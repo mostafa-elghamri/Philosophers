@@ -134,12 +134,4 @@ Beyond the specific bugs, the project taught me to think in terms of synchroniza
 
 The 42 philosophers subject. The POSIX threads documentation, especially the man pages for pthread_create, pthread_join, pthread_mutex_init, pthread_mutex_lock and pthread_mutex_unlock. The man page for gettimeofday, which I used for the timestamp. A few blog posts about the dining philosophers problem and about the correct way to prevent deadlock with the odd/even fork ordering. And conversations with peers at 42 about how to avoid false death reports and how to make the supervisor efficient without busy-waiting too hard.
 
-### How AI was used
-
-I used AI as a learning and debugging tool, not as a code generator. Every line in this project was written, tested, and can be explained by me.
-
-I used it mainly for two things. First, to understand the timing requirements of the subject more precisely, especially the rule about death messages appearing within 10 milliseconds of the actual death. I asked for explanations of how the rule is tested in practice, then verified each answer by writing small test programs and running them against the timer.
-
-Second, to debug the synchronization bugs I described above. When the program printed overlapping messages or false deaths, I described the symptom to the AI, got possible causes, and tested each hypothesis in a minimal reproduction before touching the main code. This discipline saved me a lot of hours, and it also made me better at isolating synchronization problems.
-
-I did not use AI to write functions, and I did not commit any code I could not explain line by line. The structure of the program, the choice of mutexes, the odd/even fork ordering, and the supervisor design are all decisions I made myself and can defend during the evaluation.
+ made myself and can defend during the evaluation.
